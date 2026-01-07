@@ -1,0 +1,47 @@
+# Checkpoints and models
+checkpoints_*/
+*.pt
+*.bin
+*.safetensors
+
+# Data
+*.csv
+!training_history.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Environment
+.env
+.venv/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+wandb/
+
+# HuggingFace cache
+.cache/
