@@ -36,7 +36,7 @@ Train small language models for **agentic tool selection** using Group Relative 
 ## 🔧 Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/llama-tool-router-grpo.git
+git clone https://github.com/debashis1983/llama-tool-router-grpo.git
 cd llama-tool-router-grpo
 
 pip install -r requirements.txt
